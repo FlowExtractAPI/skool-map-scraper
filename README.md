@@ -119,11 +119,12 @@ Fields with no value are `null`, so every row has the same columns in CSV and Ex
 
 ### When a community returns no members
 
-A run never ends empty without a reason. A community that can't be extracted gives one uncharged row with `notice` and `message`:
+A run never ends empty without a reason, and never ends as a failed run: anything that stops extraction gives one uncharged row with `notice` and `message`:
 
 | `notice` | Meaning | What to do |
 |---|---|---|
 | `COOKIE_MISSING` | No login cookie was given | Add your `auth_token` cookie |
+| `COOKIE_UNREADABLE` | A cookie was given but it has no `auth_token` | Paste the `auth_token` value or the whole Cookie-Editor export |
 | `COOKIE_EXPIRED` | Skool did not accept the cookie | Copy a fresh `auth_token` and run again |
 | `NOT_A_MEMBER` | Your account hasn't joined this community | Join it on Skool, then run again |
 | `PENDING_APPROVAL` / `DECLINED` | Your join request is waiting, or was declined | Wait for the admin, or use another account |
@@ -131,6 +132,8 @@ A run never ends empty without a reason. A community that can't be extracted giv
 | `MAP_EMPTY` | Nobody has pinned a location yet | Nothing to extract |
 | `NO_MATCH` | No member is pinned in the countries you picked | Widen the country filter |
 | `NOT_FOUND` / `INVALID_URL` | The link isn't a Skool community | Check the URL |
+| `BLOCKED` / `UNREACHABLE` | Skool didn't answer this time | Run again in a few minutes |
+| `INTERNAL_ERROR` | The run hit an unexpected problem; what was saved before it is kept | Run again; it's reported to us automatically |
 
 ## More Skool tools
 
@@ -165,7 +168,7 @@ Open an issue on the actor's **Issues** tab or email us (below). Custom fields a
 ## Support
 
 - 🌐 **Website:** [flowextractapi.com](https://flowextractapi.com)
-- 📧 **Email:** [flowextractapi@outlook.com](mailto:flowextractapi@outlook.com)
+- 📧 **Email:** [support@flowextractapi.com](mailto:support@flowextractapi.com)
 - 💬 **GitHub:** [FlowExtractAPI](https://github.com/FlowExtractAPI)
 - 💼 **LinkedIn:** [flowextract-api](https://www.linkedin.com/in/flowextract-api/)
 - 🐦 **X (Twitter):** [@FlowExtractAPI](https://x.com/FlowExtractAPI)
