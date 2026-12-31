@@ -1,4 +1,4 @@
-Export the members of any Skool community you belong to, straight from the community's **member map**: each member's **exact map location and country**, plus name, bio, emails in the bio, LinkedIn, Instagram, YouTube, website, role, level, points and activity dates.
+Export the members of any Skool community you belong to, straight from the community's **member map**: each member's **exact map location and country**, plus name, bio, emails in the bio, LinkedIn, Instagram, YouTube, website, role, level, points and activity dates. **1,000 members cost $0.10, Apify usage included.**
 
 ## What does Skool Members Scraper do?
 
@@ -44,14 +44,11 @@ You can also paste Cookie-Editor's whole **Export → JSON**; the actor picks `a
 
 ## How much does it cost to scrape Skool members?
 
-You pay **per member delivered**:
+**1,000 members cost $0.10, Apify's platform usage included.** You pay only for what you receive; there is no start fee.
 
-| Plan | Price per 1,000 members |
-|---|---|
-| Free | $5.00 |
-| Bronze | $3.00 |
-| Silver | $2.00 |
-| Gold and above | $1.50 |
+| Price per 1,000 | No paid plan | Starter | Scale | Business and higher |
+|---|---|---|---|---|
+| Member delivered | $0.10 | $0.10 | $0.09 | $0.08 |
 
 Members outside your country filter are skipped **before** their profile is fetched, so you never pay for them, and rows explaining why a community returned nothing are never charged. Set a spending limit on the run and the actor stops exactly there, without fetching profiles it can't deliver.
 
@@ -147,7 +144,7 @@ Need the content behind the members? **[Skool Scraper Pro](https://apify.com/dz_
 |---|---|
 | **[Skool Scraper Pro](https://apify.com/dz_omar/skool-scraper-pro?fpr=smcx63)** | Skool communities by keyword: courses, lessons, posts, comments & video downloads |
 | **[LinkedIn Company Scraper](https://apify.com/dz_omar/linkedin-company-scraper?fpr=smcx63)** | LinkedIn company pages in bulk: industry, employee count, HQ, offices & recent posts |
-| **[Facebook Ads Scraper Pro](https://apify.com/dz_omar/facebook-ads-scraper-pro?fpr=smcx63)** | Extract Facebook Ad Library data: creatives, targeting & metrics. |
+| **[Facebook Ads Scraper Pro](https://apify.com/dz_omar/facebook-ads-scraper-pro?fpr=smcx63)** | Ad Library, EU Reach & Targeting |
 | **[Facebook Comment Scraper](https://apify.com/dz_omar/facebook-comment-scraper?fpr=smcx63)** | Comments & threaded replies from Facebook reels, videos, photos, posts & groups |
 | **[Instagram Comment Scraper](https://apify.com/dz_omar/instagram-comment-scraper?fpr=smcx63)** | Comments from public Instagram Reels: usernames, text, likes & timestamps, no login |
 
